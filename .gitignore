@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Credentials and sensitive files
+*.json
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credentials*
+
+# Local application data
+*.log
+*.db
+*.duckdb
+*.duckdb.wal
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+# OLake runtime data
+olake/olake-data/
